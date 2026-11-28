@@ -1,0 +1,8 @@
+priv/
+*.pw
+credstore*
+upsd.users
+upsmon.conf
+notifications.cfg
+token.shadow
+*.key

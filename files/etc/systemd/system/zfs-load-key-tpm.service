@@ -1,0 +1,14 @@
+[Unit]
+Description=ZFS-Schluessel aus dem TPM laden
+DefaultDependencies=no
+After=zfs-import.target
+Before=zfs-mount.service pve-guests.service
+
+[Service]
+Type=oneshot
+RemainAfterExit=yes
+LoadCredentialEncrypted=zfs-key:/etc/credstore.encrypted/zfs-key.cred
+ExecStart=/usr/local/sbin/zfs-load-key-tpm.sh
+
+[Install]
+WantedBy=zfs-mount.service

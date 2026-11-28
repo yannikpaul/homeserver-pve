@@ -1,0 +1,19 @@
+  pool: rpool
+ state: ONLINE
+config:
+
+	NAME                                               STATE     READ WRITE CKSUM
+	rpool                                              ONLINE       0     0     0
+	  nvme-eui.e8238fa6bf530001001b448b43ff6320-part3  ONLINE       0     0     0
+
+errors: No known data errors
+
+  pool: tank
+ state: ONLINE
+config:
+
+	NAME                                        STATE     READ WRITE CKSUM
+	tank                                        ONLINE       0     0     0
+	  ata-WDC_WD40EFPX-68C6CN0_WD-WX42DC4MYPL5  ONLINE       0     0     0
+
+errors: No known data errors
