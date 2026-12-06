@@ -1,7 +1,10 @@
 NAME            SIZE MODEL                         SERIAL
-sda             3.6T WDC WD40EFPX-68C6CN0          WD-WX42DC4MYPL5
+sda             3.6T WDC WD40EFPX-68C6CN0          WD-WX42DC4MYTKH
 ├─sda1          3.6T                               
 └─sda9            8M                               
+sdb             3.6T WDC WD40EFPX-68C6CN0          WD-WX42DC4MYPL5
+├─sdb1          3.6T                               
+└─sdb9            8M                               
 mmcblk0        29.2G                               0xda36434b
 ├─mmcblk0p1     256M                               
 ├─mmcblk0p2       2G                               
@@ -32,6 +35,6 @@ nvme0n1       465.8G Sandisk Optimus GX 7100 500GB 26380Z806358
 ├─nvme0n1p2       1G                               
 └─nvme0n1p3     459G                               
 nvme1n1       465.8G CT500P310SSD8                 25104EA3917D
-├─nvme1n1p1       1M                               
-├─nvme1n1p2     512M                               
-└─nvme1n1p3   465.3G                               
+├─nvme1n1p1    1007K                               
+├─nvme1n1p2       1G                               
+└─nvme1n1p3     459G                               

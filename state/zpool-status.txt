@@ -1,19 +1,30 @@
   pool: rpool
  state: ONLINE
+status: One or more devices has experienced an unrecoverable error.  An
+	attempt was made to correct the error.  Applications are unaffected.
+action: Determine if the device needs to be replaced, and clear the errors
+	using 'zpool clear' or replace the device with 'zpool replace'.
+   see: https://openzfs.github.io/openzfs-docs/msg/ZFS-8000-9P
+  scan: resilvered 33.5G in 00:10:18 with 0 errors on Sun Nov 29 11:22:45 2026
 config:
 
-	NAME                                               STATE     READ WRITE CKSUM
-	rpool                                              ONLINE       0     0     0
-	  nvme-eui.e8238fa6bf530001001b448b43ff6320-part3  ONLINE       0     0     0
+	NAME                                                 STATE     READ WRITE CKSUM
+	rpool                                                ONLINE       0     0     0
+	  mirror-0                                           ONLINE       0     0     0
+	    nvme-eui.e8238fa6bf530001001b448b43ff6320-part3  ONLINE       0     0     0
+	    nvme-CT500P310SSD8_25104EA3917D-part3            ONLINE       0     0     1
 
 errors: No known data errors
 
   pool: tank
  state: ONLINE
+  scan: scrub repaired 0B in 00:05:07 with 0 errors on Sun Nov 29 11:15:27 2026
 config:
 
-	NAME                                        STATE     READ WRITE CKSUM
-	tank                                        ONLINE       0     0     0
-	  ata-WDC_WD40EFPX-68C6CN0_WD-WX42DC4MYPL5  ONLINE       0     0     0
+	NAME                                          STATE     READ WRITE CKSUM
+	tank                                          ONLINE       0     0     0
+	  mirror-0                                    ONLINE       0     0     0
+	    ata-WDC_WD40EFPX-68C6CN0_WD-WX42DC4MYPL5  ONLINE       0     0     0
+	    ata-WDC_WD40EFPX-68C6CN0_WD-WX42DC4MYTKH  ONLINE       0     0     0
 
 errors: No known data errors
